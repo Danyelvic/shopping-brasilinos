@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shopping Brasilinos — As lojas da família em um só lugar</title>
+<meta name="description" content="Shopping Brasilinos: um link só reunindo as lojas da família Brasilino em Londrina/PR. Vitrine da Eva (perfumes), Vitrine do Dany (achadinhos da Shopee) e mais lojas chegando.">
+<meta name="theme-color" content="#92400e">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: #FFFBF4;
+    color: #292524;
+    min-height: 100vh;
+  }
+  header {
+    text-align: center;
+    padding: 36px 20px 8px;
+  }
+  header .logo { font-size: 52px; line-height: 1; }
+  header h1 {
+    font-size: 34px;
+    font-weight: 800;
+    color: #92400e;
+    letter-spacing: -0.5px;
+    margin-top: 8px;
+  }
+  header p.sub {
+    font-size: 17px;
+    color: #57534e;
+    margin-top: 6px;
+  }
+  header p.city {
+    font-size: 14px;
+    color: #a8a29e;
+    margin-top: 4px;
+    font-weight: 600;
+  }
+  main {
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 20px 16px 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+  }
+  a.card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    background: #fff;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 6px 24px rgba(120, 72, 20, 0.13);
+    border: 1px solid #f5e9d5;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  a.card:active { transform: scale(0.985); }
+  .banner {
+    height: 190px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .banner img.foto {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .banner .icone { font-size: 84px; filter: drop-shadow(0 4px 10px rgba(0,0,0,0.25)); }
+  .banner-eva { background: linear-gradient(135deg, #fbbf24 0%, #d97706 100%); }
+  .banner-dany { background: linear-gradient(135deg, #fb923c 0%, #ee4d2d 100%); }
+  .banner-madalena { background: linear-gradient(135deg, #c4b5fd 0%, #7c6aae 100%); }
+  .card-body { padding: 18px 20px 20px; }
+  .card-body h2 { font-size: 25px; font-weight: 800; }
+  .card-body p.desc { font-size: 16px; color: #57534e; margin-top: 5px; line-height: 1.45; }
+  .card-body p.local { font-size: 14.5px; color: #92400e; font-weight: 700; margin-top: 10px; }
+  .entrar {
+    display: inline-block;
+    margin-top: 14px;
+    font-size: 16px;
+    font-weight: 800;
+    color: #fff;
+    background: #92400e;
+    padding: 11px 22px;
+    border-radius: 999px;
+  }
+  .entrar-laranja { background: #ee4d2d; }
+  .whats {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 12px;
+    background: #25d366;
+    color: #fff;
+    font-weight: 800;
+    font-size: 16px;
+    text-decoration: none;
+    padding: 13px 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 14px rgba(37, 211, 102, 0.35);
+  }
+  .card-breve {
+    background: #fff;
+    border-radius: 22px;
+    overflow: hidden;
+    border: 2px dashed #d6d3d1;
+    opacity: 0.92;
+  }
+  .banner-breve { height: 120px; }
+  .selo-breve {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: #292524;
+    color: #fff;
+    font-size: 12.5px;
+    font-weight: 800;
+    padding: 5px 12px;
+    border-radius: 999px;
+    letter-spacing: 0.6px;
+  }
+  .embreve-txt { font-size: 15px; color: #78716c; font-weight: 700; margin-top: 12px; }
+  .familia {
+    text-align: center;
+    font-size: 15.5px;
+    color: #78716c;
+    line-height: 1.55;
+    padding: 4px 10px 0;
+  }
+  .compartilhar {
+    display: block;
+    width: 100%;
+    margin-top: 2px;
+    background: #fff;
+    border: 2px solid #92400e;
+    color: #92400e;
+    font-size: 16px;
+    font-weight: 800;
+    padding: 13px 20px;
+    border-radius: 16px;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  footer {
+    text-align: center;
+    padding: 26px 20px 40px;
+    font-size: 13.5px;
+    color: #a8a29e;
+    line-height: 1.6;
+  }
+  footer strong { color: #78716c; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">🛍️</div>
+  <h1>Shopping Brasilinos</h1>
+  <p class="sub">As lojas da família Brasilino em um só lugar</p>
+  <p class="city">📍 LONDRINA · PR</p>
+</header>
+
+<main>
+
+  <!-- VITRINE DA EVA -->
+  <div>
+    <a class="card" href="https://danyelvic.github.io/vitrine-da-eva/">
+      <div class="banner banner-eva">
+        <!-- FOTO DA EVA: quando a foto dela em frente à casa chegar, trocar este banner por <img class="foto" src="eva.jpg" alt="Eva em frente à casa dela"> -->
+        <span class="icone">🧴</span>
+      </div>
+      <div class="card-body">
+        <h2>Vitrine da Eva</h2>
+        <p class="desc">Perfumes e cuidados — O Boticário, Natura e Eudora, com atendimento de quem entende e indica sem pressa.</p>
+        <p class="local">📍 Cafezal · atendimento na casa da Eva</p>
+        <span class="entrar">Entrar na loja →</span>
+      </div>
+    </a>
+    <a class="whats" href="https://wa.me/5543991021266?text=Oi%2C%20Eva!%20Vim%20pelo%20Shopping%20Brasilinos%20e%20quero%20saber%20mais%20dos%20perfumes.">💬 Pedir pelo WhatsApp da Eva</a>
+  </div>
+
+  <!-- VITRINE DO DANY -->
+  <div>
+    <a class="card" href="https://danyelvic.github.io/vitrine-do-dany/">
+      <div class="banner banner-dany">
+        <span class="icone">🛒</span>
+      </div>
+      <div class="card-body">
+        <h2>Vitrine do Dany</h2>
+        <p class="desc">Achadinhos e ofertas da Shopee, escolhidos a dedo e organizados por estado pra chegar mais rápido.</p>
+        <p class="local">🌐 Loja online · compra direto pela Shopee</p>
+        <span class="entrar entrar-laranja">Entrar na loja →</span>
+      </div>
+    </a>
+  </div>
+
+  <!-- EM BREVE: BAZAR DA MADALENA -->
+  <div class="card-breve">
+    <div class="banner banner-madalena banner-breve">
+      <span class="icone" style="font-size:60px;">👗</span>
+      <span class="selo-breve">EM BREVE</span>
+    </div>
+    <div class="card-body">
+      <h2>Bazar da Madalena</h2>
+      <p class="desc">O bazar da Madalena está se preparando pra entrar no shopping.</p>
+      <p class="local" style="color:#7c6aae;">📍 Zona Norte · Londrina</p>
+      <p class="embreve-txt">⏳ Loja em construção — volta logo!</p>
+    </div>
+  </div>
+
+  <p class="familia">🏠 O Shopping Brasilinos está crescendo: novas lojas da família estão a caminho. Quem entrar pro time, ganha um espaço aqui.</p>
+
+  <button class="compartilhar" id="btnShare">📤 Compartilhar o Shopping Brasilinos</button>
+
+</main>
+
+<footer>
+  <strong>Shopping Brasilinos</strong> — Londrina/PR<br>
+  Cada loja atende pelo seu próprio WhatsApp,<br>com pagamento combinado direto com o vendedor.
+</footer>
+
+<script>
+  document.getElementById('btnShare').addEventListener('click', async () => {
+    const dados = {
+      title: 'Shopping Brasilinos',
+      text: 'Conheça o Shopping Brasilinos: as lojas da família em um só lugar! Perfumes da Eva, achadinhos da Shopee do Dany e muito mais. 🛍️',
+      url: window.location.href
+    };
+    if (navigator.share) {
+      try { await navigator.share(dados); } catch (e) { /* usuário cancelou */ }
+    } else {
+      window.open('https://wa.me/?text=' + encodeURIComponent(dados.text + ' ' + dados.url), '_blank');
+    }
+  });
+</script>
+
+</body>
+</html>
